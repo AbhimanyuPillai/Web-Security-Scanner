@@ -1,8 +1,5 @@
-# Web-Security-Scanner
-A final project for CS50P. This Python-based command-line tool performs a basic security audit of websites by checking for HTTPS, critical security headers, and common administrative paths. It is designed to be a simple, yet robust, tool for a cybersecurity professional.
-
+Project: Web Security Scanner
 Video Demo: (https://youtu.be/QpWjso8lijI)
-
 Description
 This project is a Python-based command-line tool designed to perform a basic security audit of websites. As a part of my journey to become a SOC analyst, this tool automates the process of checking for common web vulnerabilities and misconfigurations that could expose a website to attackers. It works by inspecting a website's protocols, headers, and known file paths to quickly assess its security posture.
 

@@ -1,0 +1,10 @@
+https://www.google.com
+https://www.github.com
+https://www.youtube.com
+https://www.wikipedia.org
+http://localhost:8000/vulnerable.html
+https://www.apple.com
+https://www.microsoft.com
+https://www.amazon.in
+https://www.facebook.com
+https://www.twitter.com
